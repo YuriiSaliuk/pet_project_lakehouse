@@ -115,6 +115,15 @@ services:
       MINIO_ROOT_USER: minioadmin
       MINIO_ROOT_PASSWORD: minioadmin
 
+  metabase:
+    image: metabase/metabase:v0.64.13
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: always
+    ports:
+      - "3000:3000"
+    container_name: metabase\
   postgres:
     image: postgres:16
     environment:
