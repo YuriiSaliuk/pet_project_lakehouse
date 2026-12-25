@@ -224,3 +224,6 @@ __marimo__/
 
 # MinIO local storage
 /data/
+
+# Automatically generated Airflow configuration
+/config/
