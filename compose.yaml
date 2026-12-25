@@ -117,13 +117,9 @@ services:
 
   metabase:
     image: metabase/metabase:v0.64.13
-    build:
-      context: .
-      dockerfile: Dockerfile
-    restart: always
     ports:
       - "3000:3000"
-    container_name: metabase\
+    container_name: metabase
   postgres:
     image: postgres:16
     environment:
